@@ -32,7 +32,7 @@ def get_latitude_and_longitude(city_name):
     return result
 
 
-def check_if_city_exist(city_name):
+def check_if_city_exist_in_database(city_name):
     cursor.execute(f"""
         SELECT CITY_NAME
         FROM CITY
